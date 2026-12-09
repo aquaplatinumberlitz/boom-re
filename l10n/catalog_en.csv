@@ -43,7 +43,7 @@ id,source_kr,ko,vi,vi_status,en,source_en,en_status,en_notes
 하늘풍,csysstr.ssd+FxDesktop/ClientData/ClientString,하늘 물풍선,Bom nước bầu trời,translated,Sky Water Balloon,fx/ClientData/ClientString,candidate,meaning_checked
 AbnormalGameEndNoRecord,csysstr.ssd,비정상적인 게임 종료로 인해 전적이 기록되지 않습니다.,Trận đấu bị gián đoạn nên không tính thành tích.,translated,The match ended unexpectedly. It won't count toward your record.,en_id.csv,manual,polish-95:en-batch4
 Above,csysstr.ssd+FxDesktop/ClientData/ClientString,이상,Trở lên,translated,or above,en_override.csv,candidate,settled_poptag_variant
-AddChatUserList,csysstr.ssd+FxDesktop/ClientData/ClientString,님을 메신저에 추가하시겠습니까?,Bạn muốn thêm vô danh sách bạn bè hông?,translated,Would you like to add this user to your messenger?,fx/ClientData/ClientString,candidate,meaning_checked
+AddChatUserList,csysstr.ssd+FxDesktop/ClientData/ClientString,님을 메신저에 추가하시겠습니까?,Bạn muốn thêm vô danh sách bạn bè hông?,translated, will be added to your messenger. Continue?,fx/ClientData/ClientString,candidate,meaning_checked
 AddFriend,csysstr.ssd+FxDesktop/ClientData/ClientString,[CON] %s님이 친구 추가를 요청하셨습니다. 허락하시겠습니까?,[CON] %s muốn kết bạn. Đồng ý không?,translated,[CON] %s has requested to be your friend. Do you accept?,en_override.csv,candidate,settled_poptag_variant
 AddRemainingDays,csysstr.ssd+FxDesktop/ClientData/ClientString,기간이 연장되었습니다.,Đã gia hạn.,translated,The duration has been extended.,fx/ClientData/ClientString,candidate,meaning_checked
 AdminControlRoom1,csysstr.ssd+FxDesktop/ClientData/ClientString,"[알림]현재 이용중이신 방은 사기, 해킹 관련 불법 대화방이므로 폐쇄하도록 하겠습니다.
@@ -2491,7 +2491,7 @@ ConfirmInviteToGuild@ClientString,FxDesktop/ClientData/ClientString,'%s' 님을 
 ConfirmMakeNewGuild,csysstr.ssd,"새로운 길드를 만들기 위해서는 레벨 51 이상, 30만 루찌가 필요합니다. 30만 루찌를 내고 길드를 만드시겠습니까?",Lập hội cần từ cấp 51 và tốn 300.000 VÀNG. Xài 300.000 VÀNG để lập hội chứ?,translated,"You need to be level 51 or higher and have 300,000 Lucci to start a guild. Spend 300,000 Lucci to start one?",en_id.csv,manual,polish-95:en-batch13
 ConfirmMakeNewGuild@ClientString,FxDesktop/ClientData/ClientString,"새로운 길드를 만들기 위해서는 레벨 31 이상, 30만 루찌가 필요합니다. 30만 루찌를 내고 길드를 만드시겠습니까?",Lập hội cần từ cấp 31 và tốn 300.000 VÀNG. Xài 300.000 VÀNG để lập hội chứ?,translated,"You need to be level 31 or higher and have 300,000 Lucci to start a guild. Spend 300,000 Lucci to start one?",en_id.csv,manual,polish-95:en-batch13
 ConfirmMakeNewGuild2,csysstr.ssd+FxDesktop/ClientData/ClientString,길드 생성 후 60일 동안 길드원 수가 1명 이하이면 길드가 해체 될 수 있습니다. 위의 내용에 동의하시겠습니까?,"Trong 60 ngày đầu, hội chỉ có 1 thành viên hoặc ít hơn thì có thể bị giải tán. Bạn đồng ý hông?",translated,"If the guild has 1 or fewer members for 60 days after creation, it may be disbanded. Do you agree?",csysstr.ssd+fx/ClientData/ClientString,candidate,meaning_checked
-ConfirmPresent,csysstr.ssd+FxDesktop/ClientData/ClientString,님께 아이템을 선물하시겠습니까?,Bạn muốn gởi tặng món này hông?,translated,Send this item as a gift?,fx/ClientData/ClientString,candidate,meaning_checked
+ConfirmPresent,csysstr.ssd+FxDesktop/ClientData/ClientString,님께 아이템을 선물하시겠습니까?,Bạn muốn gởi tặng món này hông?,translated, will receive this item as a gift. Send it?,fx/ClientData/ClientString,candidate,meaning_checked
 ConfirmPresentCP,csysstr.ssd+FxDesktop/ClientData/ClientString,쿠폰을 선물하시겠습니까?,Tặng phiếu này chứ?,translated,Send this coupon as a gift?,fx/ClientData/ClientString,candidate,meaning_checked
 ConfirmPW,csysstr.ssd+FxDesktop/ClientData/ClientString,비밀번호확인,Xác nhận mật khẩu,translated,Confirm Password,fx/ClientData/ClientString,candidate,meaning_checked
 ConfirmQuit,csysstr.ssd+FxDesktop/ClientData/ClientString,정말로 길드를 탈퇴하시겠습니까?,Bạn chắc là muốn rời hội hông?,translated,Are you sure you want to leave the guild?,csysstr.ssd+fx/ClientData/ClientString,candidate,meaning_checked
@@ -2572,7 +2572,7 @@ Couple_MyPage_ModifyCoupleRing,csysstr.ssd,"커플링의 종류가 바뀌게 됩
  바꾸시겠습니까?","Đổi sang loại nhẫn đôi khác.
  Đổi chứ?",translated,"You're about to switch Couple Rings.
 Switch now?",en_id.csv,manual,polish-95:en-batch13
-CoupleAcceptConfirm,csysstr.ssd+FxDesktop/ClientData/ClientString,님과 크앤이 되시겠습니까?,và bạn sẽ kết đôi. Đồng ý không?,translated,Would you like to become a couple?,fx/ClientData/ClientString,candidate,meaning_checked
+CoupleAcceptConfirm,csysstr.ssd+FxDesktop/ClientData/ClientString,님과 크앤이 되시겠습니까?,và bạn sẽ kết đôi. Đồng ý không?,translated, and you will become a couple. Accept?,fx/ClientData/ClientString,candidate,meaning_checked
 CoupleAnniversaryGift100,csysstr.ssd+FxDesktop/ClientData/ClientString,100번을 봐도 지겹지 않은 아름다운*%s와 %s 커플의 100일을 축하드리며*선물로 %s을 드려요.,"Ai nhìn cũng mê đôi này, coi 100 lần vẫn hổng chán!*Chúc mừng %s và %s tròn 100 ngày bên nhau!*Tặng hai bạn %s nè.",translated,"Happy 100 days together,*%s and %s!*Here's %s to celebrate!",en_id.csv,manual,polish-95:en-batch7
 CoupleAnniversaryGift200,csysstr.ssd+FxDesktop/ClientData/ClientString,200일동안 키워온 %s님과 %s님의*예쁜사랑~ 오래오래 이어지길 바라며 %s을*선물로 드립니다.,"Mừng %s và %s*kết đôi tròn 200 ngày! Chúc hai bạn thương nhau hoài,*tặng hai bạn %s nè.",translated,200 days of beautiful love between*%s and %s~ May it last forever!*Here's a gift: %s,fx/ClientData/ClientString,candidate,meaning_checked
 CoupleAnniversaryGift356,csysstr.ssd+FxDesktop/ClientData/ClientString,사랑으로 지켜온 %s님과 %s님의 1년~*비엔비가 축하의 선물로 %s을 드립니다.,%s và %s bên nhau tròn một năm rồi~*Boom tặng hai bạn %s để mừng nè!,translated,"Happy first anniversary, %s and %s!*Here's %s from BnB to celebrate!",en_id.csv,manual,polish-95:en-batch7
@@ -2654,7 +2654,7 @@ CoupleRingNeeded,csysstr.ssd+FxDesktop/ClientData/ClientString,"커플링 아이
 ","Bạn chưa có nhẫn đôi. Ghé Siêu thị mua nha.
 ",translated,"You don't have a Couple Ring item. Please purchase one from the shop.
 ",fx/ClientData/ClientString,candidate,whitespace_from_kr
-CoupleSuccecss,csysstr.ssd+FxDesktop/ClientData/ClientString,님과 크앤이 되셨습니다.,và bạn đã kết đôi rồi!,translated,You are now a couple!,fx/ClientData/ClientString,candidate,meaning_checked
+CoupleSuccecss,csysstr.ssd+FxDesktop/ClientData/ClientString,님과 크앤이 되셨습니다.,và bạn đã kết đôi rồi!,translated, and you are now a couple!,fx/ClientData/ClientString,candidate,meaning_checked
 CoupleTipMessage,csysstr.ssd+FxDesktop/ClientData/ClientString,크앤이 없습니다.,Chưa kết đôi.,translated,You don't have a sweetie.,fx/ClientData/ClientString,candidate,meaning_checked
 CouponDate,csysstr.ssd+FxDesktop/ClientData/ClientString,남은기간,Thời hạn còn lại,translated,Remaining,fx/ClientData/ClientString,candidate,meaning_checked
 CouponEnter,csysstr.ssd+FxDesktop/ClientData/ClientString,쿠폰 번호를 입력해주세요.,Bạn nhập mã phiếu nha.,translated,Please enter your coupon number.,fx/ClientData/ClientString,candidate,meaning_checked
@@ -9147,13 +9147,13 @@ Pet_Say_InGame_035_01_02,csysstr.ssd,핑크요정은 항상 주인님 편이에�
 Pet_Say_InGame_035_02_00,csysstr.ssd,주인님! 다음번은 자신있어요,"Bạn ơi, lần sau tui làm được mà!",translated,"I've got a good feeling about next time, Master!",en_id.csv,manual,polish-95:en-batch14
 Pet_Say_InGame_035_03_00,csysstr.ssd,주인님 다음엔 핑크요정이 더 열심히할게요,Ván sau Tiên Hồng sẽ ráng hơn nha bạn.,translated,"Pink Fairy will try harder next time, Master!",en_id.csv,manual,polish-95:en-batch14
 Pet_Say_InGame_035_03_01,csysstr.ssd,슬퍼하지마세요. 다음에는 이길 수 있어요.,Đừng buồn nha. Ván sau bạn thắng cho coi.,translated,Don't be sad. We can win next time.,en_id.csv,manual,polish-95:en-batch14
-Pet_Say_InGame_036_00_00,csysstr.ssd,님! 조심하세요! 죽을뻔 했잖아요!,Coi chừng bạn ơi! Suýt tiêu rồi đó!,translated,Look out! That was a close one!,en_id.csv,manual,polish-95:en-batch6
-Pet_Say_InGame_036_00_01,csysstr.ssd,님! 조심하세요 제가 옆에 따라다니면서 보호해드릴게요!,Coi chừng! Tui theo sát giữ an toàn cho bạn nha!,translated,Careful! Stick with me and I'll keep you safe!,en_id.csv,manual,polish-95:en-batch6
+Pet_Say_InGame_036_00_00,csysstr.ssd,님! 조심하세요! 죽을뻔 했잖아요!,Coi chừng bạn ơi! Suýt tiêu rồi đó!,translated,", look out! That was a close one!",en_id.csv,manual,polish-95:en-batch6
+Pet_Say_InGame_036_00_01,csysstr.ssd,님! 조심하세요 제가 옆에 따라다니면서 보호해드릴게요!,Coi chừng! Tui theo sát giữ an toàn cho bạn nha!,translated,", careful! Stick with me and I'll keep you safe!",en_id.csv,manual,polish-95:en-batch6
 Pet_Say_InGame_036_00_02,csysstr.ssd,훗! 제가구했어요! ,Hứ! Tui cứu bạn rồi đó! ,translated,Heh! I saved you!,en_id.csv,manual,polish-95:en-batch6
 Pet_Say_InGame_036_01_00,csysstr.ssd,"제 도움만 도움만 있으면, 당신은 무조건 WIN!!",Có tui phụ là bạn thắng chắc!!,translated,"With me helping, you're a shoo-in to win!",en_id.csv,manual,polish-95:en-batch6
 Pet_Say_InGame_036_01_01,csysstr.ssd,비엔비에서 제 파워를 이겨낼 사람은 없어요!! 제가 도우면 무조건승리 ,Cả Boom chẳng ai đọ nổi sức tui!! Có tui phụ là thắng chắc ,translated,"Nobody in BnB can match my power! With me on your side, you can't lose!",en_id.csv,manual,polish-95:en-batch14
 Pet_Say_InGame_036_01_02,csysstr.ssd,당신이 게임하는 내내 제가 무조건 도와줄게요!!,"Bạn cứ chơi đi, có tui phụ từ đầu tới cuối!!",translated,I've got your back the whole match!,en_id.csv,manual,polish-95:en-batch6
-Pet_Say_InGame_036_02_00,csysstr.ssd,님! 다음판은 더 열심히 도와줄게요!,"Bạn ơi, ván sau tui ráng phụ bạn nhiều hơn nghen!",translated,I'll do a better job of helping you next round!,en_id.csv,manual,polish-95:en-batch6
+Pet_Say_InGame_036_02_00,csysstr.ssd,님! 다음판은 더 열심히 도와줄게요!,"Bạn ơi, ván sau tui ráng phụ bạn nhiều hơn nghen!",translated,", I'll do a better job of helping you next round!",en_id.csv,manual,polish-95:en-batch6
 Pet_Say_InGame_036_03_00,csysstr.ssd,하. 잠깐 미쿠찡을 생각했어요. 다시다시! 다시해요,"Hà, tui mới nghĩ tới Miku chút xíu. Lại, lại nha! Chơi lại đi!",translated,"Oops, I was thinking about Miku-chan. Rematch! Rematch!",en_id.csv,manual,polish-95:en-batch6
 Pet_Say_InGame_036_03_01,csysstr.ssd,잠깐 다른 생각을 했어요. 정신 차리고 보호해줄게요. 다시해요!,"Tui lơ đãng chút xíu. Chơi lại nha, lần này tui canh kỹ cho bạn!",translated,I got distracted. I'll keep my eyes on you this time. Let's try again!,en_id.csv,manual,polish-95:en-batch6
 Pet_Say_InGame_037_00_00,csysstr.ssd,내 행운의 먹물이 너를 구한거다,Nhờ mực hên của tui mà bạn thoát đó!,translated,My lucky ink saved you!,en_id.csv,manual,polish-95:en-batch14
@@ -10098,7 +10098,7 @@ ProcessOtherPrepare,csysstr.ssd+FxDesktop/ClientData/ClientString," 다른 요�
 "," Game đang xử lý yêu cầu khác. Bạn chờ chút nha.
 ",translated," Processing another request. Please wait.
 ",fx/ClientData/ClientString,candidate,whitespace_from_kr
-Propose,csysstr.ssd+FxDesktop/ClientData/ClientString,님에게 크앤신청을 합니다.,sẽ nhận được lời mời kết đôi.,translated,Sending a couple request.,fx/ClientData/ClientString,candidate,meaning_checked
+Propose,csysstr.ssd+FxDesktop/ClientData/ClientString,님에게 크앤신청을 합니다.,sẽ nhận được lời mời kết đôi.,translated, will receive your couple request.,fx/ClientData/ClientString,candidate,meaning_checked
 ProposeBreakCoupleConfirm,csysstr.ssd,%s님께 크앤신청 하시면 %s님과 헤어지게 됩니다. 신청 하시겠습니까?,Ngỏ lời kết đôi với %s thì bạn sẽ chia tay %s. Vẫn ngỏ lời chứ?,translated,"If you ask %s to be your partner, you'll break up with %s. Send the request?",en_id.csv,manual,polish-95:en-batch6
 ProposeCancleConfirm,csysstr.ssd+FxDesktop/ClientData/ClientString,"%s님에게 크앤을 신청하셨습니다. 채널을 이동하거나 접속을 종료하면 신청이 취소됩니다. 취소하시겠습니까?
 ","Bạn đã gởi lời mời kết đôi cho %s. Đổi kênh hay thoát game là lời mời bị hủy. Hủy luôn nha?
@@ -23956,13 +23956,13 @@ q:FishTrade_DonationDlgDesc,csysqstr.ssd,"어릴때부터 저는 남들과 달�
 베풀며 사는게.. 뭔가.. 일상이니까? ","Từ nhỏ tui đã khác mọi người rồi.
 Vì giúp đỡ người khác.. là chuyện thường ngày mà? ",translated,"Even as a kid, I was a little different.
 Giving things away is just... what I do, I guess?  ",en_id.csv,manual,polish-95:en-batch9
-q:FishTrade_DonationMsg1,csysqstr.ssd,님이 물고기를 기부해 주셨습니다,đã quyên góp cá,translated,donated fish.,en_id.csv,manual,polish-95:en-batch17
-q:FishTrade_DonationMsg2,csysqstr.ssd,님이 싱싱한 물고기를 기부해 주셨습니다,đã quyên góp cá tươi,translated,donated fresh fish.,en_id.csv,manual,polish-95:en-batch17
-q:FishTrade_DonationMsg3,csysqstr.ssd,님이 팔딱 팔딱 싱싱한 물고기를 기부해 주셨습니다,đã quyên góp cá tươi còn nhảy tanh tách,translated,donated fish so fresh they're still flopping!,en_id.csv,manual,polish-95:en-batch17
+q:FishTrade_DonationMsg1,csysqstr.ssd,님이 물고기를 기부해 주셨습니다,đã quyên góp cá,translated, donated fish.,en_id.csv,manual,polish-95:en-batch17
+q:FishTrade_DonationMsg2,csysqstr.ssd,님이 싱싱한 물고기를 기부해 주셨습니다,đã quyên góp cá tươi,translated, donated fresh fish.,en_id.csv,manual,polish-95:en-batch17
+q:FishTrade_DonationMsg3,csysqstr.ssd,님이 팔딱 팔딱 싱싱한 물고기를 기부해 주셨습니다,đã quyên góp cá tươi còn nhảy tanh tách,translated, donated fish so fresh they're still flopping!,en_id.csv,manual,polish-95:en-batch17
 q:FishTrade_DonationMsg4,csysqstr.ssd,님이 통큰 기부를! 와우~ 물고기 사롸있네~,đã quyên góp thật hào phóng! Wow~ Cá tươi rói luôn~,translated," made a big donation! Wow, look at those fish go!",en_id.csv,manual,polish-95:en-batch9
 q:FishTrade_DonationMsg5,csysqstr.ssd,님이 대량의 물고기를 기부하셨습니다! 대-애박. 대박사건,đã quyên góp một lượng lớn cá! Quá đ-đỉnh. Chuyện lớn rồi,translated, donated a ton of fish! Now that's a splash!,en_id.csv,manual,polish-95:en-batch9
 q:FishTrade_DonationMsg6,csysqstr.ssd,님이 기부한 물고기로 수족관이 터지기 일보 직전이에요!!,đã quyên góp nhiều cá đến nỗi bể cá sắp nổ tung rồi!!,translated, donated so many fish the aquarium's about to burst!,en_id.csv,manual,polish-95:en-batch9
-q:FishTrade_DonationMsg7,csysqstr.ssd,님이 기부한 물고기로 수족관이 터졌습니다!!! 와우,đã quyên góp nhiều cá đến nỗi bể cá nổ tung rồi!!! Wow,translated,donated so many fish the aquarium burst! Wow!,en_id.csv,manual,polish-95:en-batch17
+q:FishTrade_DonationMsg7,csysqstr.ssd,님이 기부한 물고기로 수족관이 터졌습니다!!! 와우,đã quyên góp nhiều cá đến nỗi bể cá nổ tung rồi!!! Wow,translated, donated so many fish the aquarium burst! Wow!,en_id.csv,manual,polish-95:en-batch17
 q:FishTrade_DonationMsg8,csysqstr.ssd,님 혹시 천사..아닌가요? 이렇게많은 물고기를 기부해주시다니!,", bạn là thiên thần hả ta...? Góp gì mà nhiều cá dữ vậy!",translated,", are you an angel or what? Look at all the fish you donated!",en_id.csv,manual,polish-95:en-batch9
 q:FishTrade_DonationMsg9,csysqstr.ssd,님 당신이 말로만 듣던 기부천사군요. 만나뵙게 되서 반가워요,", thì ra bạn là thiên thần quyên góp mà tui nghe kể! Gặp bạn vui quá.",translated,", so you're the bighearted donor I've heard about! Great to meet you!",en_id.csv,manual,polish-95:en-batch17
 q:FishTrade_FishLackMsg,csysqstr.ssd,앗! 물고기가 모자라 요리를 만들 수 없어! 물고기를 더 잡아오라구!,Á! Không đủ cá để nấu ăn rồi! Bắt thêm cá về đi!,translated,Uh-oh! We don't have enough fish for this dish. Go catch a few more!,en_id.csv,manual,polish-95:en-batch9
@@ -23976,13 +23976,13 @@ q:FishTrade_ReleaseDlgDesc,csysqstr.ssd,"퍼덕퍼덕. 퍼덕퍼덕. 살아있�
 những con cá còn sống đi.. ",translated,"Flap, flap. Flap, flap. I think it's time
 to let the live fish go...  ",en_id.csv,manual,polish-95:en-batch9
 q:FishTrade_ReleaseLimitMsg,csysqstr.ssd,기부와 방생은 하루에 1번만 할 수 있소! 내일 다시 하이소!,Mỗi ngày chỉ được góp cá và thả cá 1 lần thôi! Mai ghé lại nha!,translated,You can only donate and release fish once a day. Come back tomorrow!,en_id.csv,manual,polish-95:en-extra
-q:FishTrade_ReleaseMsg1,csysqstr.ssd,님이 물고기를 놓아주었습니다,đã thả cá,translated,released fish.,en_id.csv,manual,polish-95:en-batch17
-q:FishTrade_ReleaseMsg2,csysqstr.ssd,님이 싱싱한 물고기를 놓아주었습니다,đã thả cá tươi,translated,released fresh fish.,en_id.csv,manual,polish-95:en-batch17
-q:FishTrade_ReleaseMsg3,csysqstr.ssd,님이 팔딱 팔딱 싱싱한 물고기를 놓아주었습니다,đã thả cá tươi còn nhảy tanh tách,translated,released fish so fresh they're still flopping!,en_id.csv,manual,polish-95:en-batch17
+q:FishTrade_ReleaseMsg1,csysqstr.ssd,님이 물고기를 놓아주었습니다,đã thả cá,translated, released fish.,en_id.csv,manual,polish-95:en-batch17
+q:FishTrade_ReleaseMsg2,csysqstr.ssd,님이 싱싱한 물고기를 놓아주었습니다,đã thả cá tươi,translated, released fresh fish.,en_id.csv,manual,polish-95:en-batch17
+q:FishTrade_ReleaseMsg3,csysqstr.ssd,님이 팔딱 팔딱 싱싱한 물고기를 놓아주었습니다,đã thả cá tươi còn nhảy tanh tách,translated, released fish so fresh they're still flopping!,en_id.csv,manual,polish-95:en-batch17
 q:FishTrade_ReleaseMsg4,csysqstr.ssd,님!  이렇게 많은 물고기 다 풀어주는거? 와우,!  Bạn thả hết số cá này sao? Wow,translated,"! Wow, you're letting all those fish go?",en_id.csv,manual,polish-95:en-batch17
 q:FishTrade_ReleaseMsg5,csysqstr.ssd,님이 대량의 물고기를 놓아주셨습니다! 대-애박. 대박사건,đã thả một lượng lớn cá! Quá đ-đỉnh. Chuyện lớn rồi,translated, released a ton of fish! Now that's a splash!,en_id.csv,manual,polish-95:en-batch9
-q:FishTrade_ReleaseMsg6,csysqstr.ssd,님이 놓아준 물고기로 바다에 물고기가 넘쳐나고 있습니다,đã thả nhiều cá khiến Biển đầy ắp cá,translated,has released enough fish to fill the sea.,en_id.csv,manual,polish-95:en-batch17
-q:FishTrade_ReleaseMsg7,csysqstr.ssd,님이 놓아준 물고기로 바다에 물고기가 넘치다 못해 흐르네요,đã thả nhiều cá đến nỗi Biển tràn cả cá ra ngoài,translated,has released so many fish the sea's overflowing!,en_id.csv,manual,polish-95:en-batch17
+q:FishTrade_ReleaseMsg6,csysqstr.ssd,님이 놓아준 물고기로 바다에 물고기가 넘쳐나고 있습니다,đã thả nhiều cá khiến Biển đầy ắp cá,translated, has released enough fish to fill the sea.,en_id.csv,manual,polish-95:en-batch17
+q:FishTrade_ReleaseMsg7,csysqstr.ssd,님이 놓아준 물고기로 바다에 물고기가 넘치다 못해 흐르네요,đã thả nhiều cá đến nỗi Biển tràn cả cá ra ngoài,translated, has released so many fish the sea's overflowing!,en_id.csv,manual,polish-95:en-batch17
 q:FishTrade_ReleaseMsg8,csysqstr.ssd,님 덕분에 바다에 물보다 물고기가 많은 희귀한 현상이 일어났습니다!!,", nhờ bạn mà xảy ra hiện tượng hiếm thấy: cá trong Biển nhiều hơn cả nước!!",translated,", you've put so many fish back that the ocean's got more fish than water!",en_id.csv,manual,polish-95:en-batch9
 q:FishTrade_ReleaseMsg9,csysqstr.ssd,님 당신을 생태계 지킴이로 임명할께요. 대통령 만나러갑시다,", tui xin bổ nhiệm bạn làm người bảo vệ hệ sinh thái. Cùng đi gặp tổng thống nào",translated,", I'm naming you a guardian of the ecosystem. Let's go meet the president!",en_id.csv,manual,polish-95:en-batch17
 q:WinOnly_EndToolTip,csysqstr.ssd,[패자부활퀘스트] 완료!!,Xong [Nhiệm vụ hồi sinh người thua]!!,translated,[Second Chance Quest] complete!,en_id.csv,manual,polish-95:en-batch11
